@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "17016534554",
+    "project_id": "laliga-shirt",
+    "storage_bucket": "laliga-shirt.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:17016534554:android:8f59de2142692cbcea83a3",
+        "android_client_info": {
+          "package_name": "com.example.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkJC4ZdoxSqiglXoXh4KkNxSMcqoFeMSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
